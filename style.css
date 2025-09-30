@@ -1,0 +1,56 @@
+/* General Page Styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header Styling */
+header {
+    background-color: #4a0811;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Profile Photo */
+.profile {
+    text-align: center;
+    margin: 30px;
+}
+.profile img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 9px solid #830808;
+}
+
+/* Skills Section */
+.skills {
+    background: #9e5454;
+    padding: 40px;
+    margin: 20px;
+    border-radius: 50px;
+}
+.skills ul {
+    list-style: square;
+}
+
+/* Contact Section */
+.contact {
+    background: #9e5454;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 50px;
+}
+
+/* Footer Styling */
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
